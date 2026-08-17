@@ -1,5 +1,9 @@
 # AppAnalyze.AI - 100 App Research & Buildability Matrix
 
+[![Live Demo](https://img.shields.io/badge/Live_Deployed_App-https%3A%2F%2Fanalyzeai--sooty.vercel.app%2F-6366f1?style=for-the-badge&logo=vercel)](https://analyzeai-sooty.vercel.app/)
+
+> 🌐 **Live Deployed Web Application**: **[https://analyzeai-sooty.vercel.app/](https://analyzeai-sooty.vercel.app/)**
+
 This repository contains the complete automated research pipeline, pattern analysis engine, verification framework, and interactive HTML Case Study dashboard analyzing **100 target software applications** for Composio agent toolkit buildability.
 
 ---
