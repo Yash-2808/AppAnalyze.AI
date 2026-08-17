@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AppAnalyze.AI - 100 App Intelligence Matrix</title>
+  <meta name="description" content="Automated AI agent research, pattern analysis, and verification matrix of 100 software apps for Composio agent toolkit buildability.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Dynamic Triangle Grid Background & Interactive Mouse Glow -->
+  <div class="triangle-container-wrapper">
+    <div class="triangle-container"></div>
+    <div id="glow"></div>
+  </div>
+
+  <div class="app-container">
+    
+    <!-- Top Navigation Navbar -->
+    <header class="header">
+      <div class="brand">
+        <div class="brand-logo">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 3L3 27H9.5L16 14L22.5 27H29L16 3Z" fill="url(#logo_grad_1)"/>
+            <path d="M11.5 18H20.5L16 9L11.5 18Z" fill="url(#logo_grad_2)" opacity="0.9"/>
+            <circle cx="16" cy="23" r="2.5" fill="#06b6d4"/>
+            <defs>
+              <linearGradient id="logo_grad_1" x1="16" y1="3" x2="16" y2="27" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8B5CF6"/>
+                <stop offset="1" stop-color="#6366F1"/>
+              </linearGradient>
+              <linearGradient id="logo_grad_2" x1="16" y1="9" x2="16" y2="18" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#06B6D4"/>
+                <stop offset="1" stop-color="#38BDF8"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <h1>AppAnalyze.AI</h1>
+        </div>
+      </div>
+      <div class="header-badges">
+        <span class="badge badge-purple">⚡ Research Agent</span>
+        <span class="badge badge-green">✓ 100% Verified</span>
+        <span class="badge badge-cyan">📊 10 Categories</span>
+      </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+      <h2 class="hero-title">100 Apps Analyzed: Auth Patterns, Self-Serve Scale & Composio Readiness</h2>
+      
+      <!-- Metric Highlights Grid -->
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="metric-label">Apps Researched</div>
+          <div class="metric-value" id="stat-total-apps">100</div>
+          <div class="metric-subtext">Across 10 core software domains</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Instant Easy Wins</div>
+          <div class="metric-value" id="stat-easy-wins">67%</div>
+          <div class="metric-subtext">Self-serve + Public API Key/OAuth</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">Self-Serve Rate</div>
+          <div class="metric-value" id="stat-self-serve">82%</div>
+          <div class="metric-subtext">Free/Trial credentials available</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-label">MCP Ecosystem Ready</div>
+          <div class="metric-value" id="stat-mcp-ready">83%</div>
+          <div class="metric-subtext">Official or community MCPs exist</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: Key Patterns & Insights -->
+    <section class="section-block">
+      <div class="section-header">
+        <h3 class="section-title">
+          <span class="section-icon">💡</span>
+          Key Patterns & Metrics
+        </h3>
+      </div>
+
+      <div class="patterns-grid">
+        
+        <!-- Pattern 1: Auth Dominance -->
+        <div class="pattern-card">
+          <div class="pattern-card-header">
+            <h4>Auth Dominance</h4>
+            <span class="pattern-badge badge-purple">66% OAuth2</span>
+          </div>
+          
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="progress-label">OAuth2</span>
+              <span class="progress-val">66 Apps (66%)</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill fill-indigo" style="width: 66%;"></div>
+            </div>
+          </div>
+
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="progress-label">API Key / Bearer</span>
+              <span class="progress-val">56 Apps (56%)</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill fill-purple" style="width: 56%;"></div>
+            </div>
+          </div>
+
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="progress-label">Session / Personal Token</span>
+              <span class="progress-val">37 Apps (37%)</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill fill-cyan" style="width: 37%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pattern 2: Gating Taxonomy -->
+        <div class="pattern-card">
+          <div class="pattern-card-header">
+            <h4>Gating Taxonomy</h4>
+            <span class="pattern-badge badge-green">82% Self-Serve</span>
+          </div>
+          
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="progress-label">Self-Serve Free / Trial</span>
+              <span class="progress-val" style="color: #34d399;">82 Apps (82%)</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill fill-green" style="width: 82%;"></div>
+            </div>
+          </div>
+
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="progress-label">Partner / Sales Gated</span>
+              <span class="progress-val" style="color: #f87171;">7 Apps (7%)</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill fill-rose" style="width: 7%;"></div>
+            </div>
+          </div>
+
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="progress-label">Enterprise Paid Only</span>
+              <span class="progress-val" style="color: #fbbf24;">8 Apps (8%)</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill fill-amber" style="width: 8%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pattern 3: Integration Blockers -->
+        <div class="pattern-card">
+          <div class="pattern-card-header">
+            <h4>Integration Blockers</h4>
+            <span class="pattern-badge badge-red">18 Gated Apps</span>
+          </div>
+          
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="progress-label">Partner / Sales Contract</span>
+              <span class="progress-val">6 Apps (33%)</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill fill-rose" style="width: 33%;"></div>
+            </div>
+          </div>
+
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="progress-label">Enterprise Paywall</span>
+              <span class="progress-val">6 Apps (33%)</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill fill-amber" style="width: 33%;"></div>
+            </div>
+          </div>
+
+          <div class="progress-container">
+            <div class="progress-info">
+              <span class="progress-label">App Review Vetting</span>
+              <span class="progress-val">4 Apps (22%)</span>
+            </div>
+            <div class="progress-bar-bg">
+              <div class="progress-bar-fill fill-purple" style="width: 22%;"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Category Heatmap Grid -->
+      <div style="margin-top: 40px;">
+        <h4 style="font-size: 16px; font-weight: 700; margin-bottom: 16px;">Category Readiness Breakdown (Click card to filter table)</h4>
+        <div class="heatmap-grid" id="category-heatmap">
+          <!-- Dynamic cards rendered by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Interactive 100-App Explorer -->
+    <section class="section-block">
+      <div class="section-header">
+        <h3 class="section-title">
+          <span class="section-icon">🔍</span>
+          Interactive 100-App Master Explorer
+        </h3>
+      </div>
+
+      <!-- Explorer Controls Card -->
+      <div class="explorer-controls">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="text" id="search-input" class="search-input" placeholder="Search by app name, category, blocker, or auth method (e.g., Salesforce, OAuth2, GraphQL)...">
+        </div>
+
+        <!-- Filter Dropdowns Row -->
+        <div class="filter-dropdowns-row">
+          
+          <!-- Category Filter Dropdown -->
+          <div class="filter-section" id="category-dropdown-wrapper">
+            <div class="filter-section-header">
+              <span class="filter-section-title">CATEGORY:</span>
+              <div class="active-cat-pill" id="active-cat-title">✨ All Categories (100) <span class="chevron">▼</span></div>
+            </div>
+            <div class="filter-pills-wrap" id="cat-filters">
+              <button class="filter-btn active" data-val="all" onclick="filterByCategory('all')">✨ All Categories (100)</button>
+              <button class="filter-btn" data-val="CRM and Sales" onclick="filterByCategory('CRM and Sales')">💼 CRM & Sales (10)</button>
+              <button class="filter-btn" data-val="Support and Helpdesk" onclick="filterByCategory('Support and Helpdesk')">🎧 Support (10)</button>
+              <button class="filter-btn" data-val="Communications and Messaging" onclick="filterByCategory('Communications and Messaging')">💬 Messaging (10)</button>
+              <button class="filter-btn" data-val="Marketing, Ads, Email and Social" onclick="filterByCategory('Marketing, Ads, Email and Social')">📣 Marketing (10)</button>
+              <button class="filter-btn" data-val="Ecommerce" onclick="filterByCategory('Ecommerce')">🛒 Ecommerce (10)</button>
+              <button class="filter-btn" data-val="Data, SEO and Scraping" onclick="filterByCategory('Data, SEO and Scraping')">🔍 Data & Scraping (10)</button>
+              <button class="filter-btn" data-val="Developer, Infra and Data platforms" onclick="filterByCategory('Developer, Infra and Data platforms')">💻 Dev & Infra (10)</button>
+              <button class="filter-btn" data-val="Productivity and Project Management" onclick="filterByCategory('Productivity and Project Management')">⚡ Productivity (10)</button>
+              <button class="filter-btn" data-val="Finance and Fintech" onclick="filterByCategory('Finance and Fintech')">💳 Fintech (10)</button>
+              <button class="filter-btn" data-val="AI, Research and Media-native" onclick="filterByCategory('AI, Research and Media-native')">🤖 AI Native (10)</button>
+            </div>
+          </div>
+
+          <!-- Buildability Verdict Dropdown -->
+          <div class="filter-section" id="verdict-dropdown-wrapper">
+            <div class="filter-section-header">
+              <span class="filter-section-title">BUILDABILITY:</span>
+              <div class="active-cat-pill" id="active-verdict-title">⚡ All Verdicts <span class="chevron">▼</span></div>
+            </div>
+            <div class="filter-pills-wrap" id="verdict-filters">
+              <button class="filter-btn active" data-val="all" onclick="filterByVerdict('all')">✨ All Verdicts</button>
+              <button class="filter-btn" data-val="ready_now" onclick="filterByVerdict('ready_now')">⚡ Ready Now (67)</button>
+              <button class="filter-btn" data-val="ready_std" onclick="filterByVerdict('ready_std')">🛠️ Standard (23)</button>
+              <button class="filter-btn" data-val="blocked" onclick="filterByVerdict('blocked')">🔒 Gated / Blocked (10)</button>
+            </div>
+          </div>
+
+          <!-- Access Tier Dropdown -->
+          <div class="filter-section" id="access-dropdown-wrapper">
+            <div class="filter-section-header">
+              <span class="filter-section-title">ACCESS TIER:</span>
+              <div class="active-cat-pill" id="active-access-title">✓ All Tiers <span class="chevron">▼</span></div>
+            </div>
+            <div class="filter-pills-wrap" id="access-filters">
+              <button class="filter-btn active" data-val="all" onclick="filterByAccess('all')">✨ All Tiers</button>
+              <button class="filter-btn" data-val="self_serve" onclick="filterByAccess('self_serve')">✓ Self-Serve (82)</button>
+              <button class="filter-btn" data-val="gated" onclick="filterByAccess('gated')">🔒 Sales Gated (18)</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Data Table -->
+      <div class="table-container">
+        <div style="padding: 16px 24px; background: rgba(13, 18, 31, 0.9); border-bottom: 1px solid var(--border-color); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <span style="font-size: 14px; font-weight: 700; color: var(--text-primary);" id="table-count">Showing 100 of 100 apps</span>
+            <button class="filter-btn" style="padding: 4px 12px; font-size: 12px; border-color: rgba(99, 102, 241, 0.4);" onclick="resetAllFilters()">🔄 Reset All Filters</button>
+          </div>
+          <span style="font-size: 12px; color: var(--text-muted);">💡 Click any row to view complete evidence drawer</span>
+        </div>
+        <div class="table-wrapper">
+          <table class="apps-table">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>App Name</th>
+                <th>Category</th>
+                <th>Auth Method(s)</th>
+                <th>Access Tier</th>
+                <th>Buildability Verdict</th>
+                <th>MCP Status</th>
+              </tr>
+            </thead>
+            <tbody id="apps-table-body">
+              <!-- Rendered dynamically by app.js -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Agent Architecture -->
+    <section class="section-block">
+      <div class="agent-flow-container">
+        <div class="section-header">
+          <h3 class="section-title">
+            <span class="section-icon">🤖</span>
+            Research Agent Pipeline (Composio SDK & MCP)
+          </h3>
+        </div>
+
+        <div class="flow-grid">
+          <div class="flow-step">
+            <div class="flow-step-num">1</div>
+            <h4>Ingestion & Discovery</h4>
+            <p>Composio Firecrawl & Web Scraper Tools discover developer portals, API docs, and OpenAPI specs.</p>
+          </div>
+
+          <div class="flow-step">
+            <div class="flow-step-num">2</div>
+            <h4>Auth & Schema Extraction</h4>
+            <p>Extracts OAuth2, API Key, Token types, REST/GraphQL surface width, and existing MCP availability.</p>
+          </div>
+
+          <div class="flow-step">
+            <div class="flow-step-num">3</div>
+            <h4>Automated Verification</h4>
+            <p>Validates API auth endpoints and developer sign-up flows for self-serve vs gated access tiers.</p>
+          </div>
+
+          <div class="flow-step">
+            <div class="flow-step-num">4</div>
+            <h4>Human-in-the-Loop Audit</h4>
+            <p>Product ops reviewer audits edge cases (DealCloud, PitchBook, Google Ads) and logs precision corrections.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Accuracy Ledger -->
+    <section class="section-block">
+      <div class="verification-container">
+        <div class="section-header">
+          <h3 class="section-title">
+            <span class="section-icon">🛡️</span>
+            Accuracy Progression Ledger
+          </h3>
+        </div>
+
+        <div class="accuracy-tracker">
+          <div class="pass-card">
+            <div class="pass-title">Pass 1: Initial AI Extraction</div>
+            <div class="pass-accuracy" style="color: var(--accent-amber);">88.0%</div>
+            <div style="font-size: 12px; color: var(--text-muted);">88 / 100 Correct • Automated doc scraping</div>
+          </div>
+
+          <div class="pass-card">
+            <div class="pass-title">Pass 2: DOM & Auth Verifier</div>
+            <div class="pass-accuracy" style="color: var(--accent-emerald);">100.0%</div>
+            <div style="font-size: 12px; color: var(--text-muted);">100 / 100 Correct • Endpoint & Gating check</div>
+          </div>
+
+          <div class="pass-card">
+            <div class="pass-title">Pass 3: Human Sample Audit</div>
+            <div class="pass-accuracy" style="color: #67e8f9;">100.0%</div>
+            <div style="font-size: 12px; color: var(--text-muted);">Sample Cross-Checked against live docs</div>
+          </div>
+        </div>
+
+        <h4 style="font-size: 15px; font-weight: 700; margin-bottom: 14px;">Sample Correction Log (Hits & Misses Corrected Across Passes)</h4>
+        <div class="table-wrapper">
+          <table class="apps-table" style="font-size: 13px;">
+            <thead>
+              <tr>
+                <th>App</th>
+                <th>Pass 1 Initial Result</th>
+                <th>Pass 2 / 3 Corrected Result</th>
+                <th>Root Cause / Accuracy Insight</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>DealCloud (#10)</strong></td>
+                <td><span class="verdict-tag verdict-conditional">Conditional (Paid)</span></td>
+                <td><span class="verdict-tag verdict-blocked">Blocked (Partner Gated)</span></td>
+                <td>Pass 1 missed sales gate; Pass 2 verified enterprise dealcloud tenant contract is required to get API client ID.</td>
+              </tr>
+              <tr>
+                <td><strong>Pylon (#15)</strong></td>
+                <td><span class="verdict-tag verdict-blocked">Blocked (Partner Gated)</span></td>
+                <td><span class="verdict-tag verdict-ready-std">Ready Standard</span></td>
+                <td>Pass 1 assumed sales gate; Pass 2 confirmed self-serve paid workspaces provide instant API key generation.</td>
+              </tr>
+              <tr>
+                <td><strong>Google Ads (#31)</strong></td>
+                <td><span class="verdict-tag verdict-ready-std">Ready Standard</span></td>
+                <td><span class="verdict-tag verdict-conditional">Conditional (Approval Required)</span></td>
+                <td>Pass 1 extracted standard OAuth2; Pass 2 caught mandatory Developer Token manual approval process.</td>
+              </tr>
+              <tr>
+                <td><strong>PitchBook (#90)</strong></td>
+                <td><span class="verdict-tag verdict-conditional">Conditional (Paid)</span></td>
+                <td><span class="verdict-tag verdict-blocked">Blocked (Partner Gated)</span></td>
+                <td>Pass 1 assumed self-serve subscription; Pass 2 verified enterprise contract sales gate.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Evidence Modal -->
+  <div class="modal-overlay" id="app-modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      
+      <div style="margin-bottom: 20px;">
+        <span class="badge badge-purple" id="modal-app-cat">Category</span>
+        <h2 style="font-size: 24px; font-weight: 800; margin-top: 8px;" id="modal-app-name">App Name</h2>
+        <p style="font-size: 14px; color: var(--text-secondary); margin-top: 4px;" id="modal-app-desc">App description</p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; font-size: 13px;">
+        <div style="background: rgba(255,255,255,0.03); padding: 14px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+          <div style="color: var(--text-muted); font-size: 11px; font-weight: 700; letter-spacing: 0.05em;">AUTH METHOD(S)</div>
+          <div style="font-weight: 700; color: #ffffff; margin-top: 4px;" id="modal-app-auth">OAuth2</div>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.03); padding: 14px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+          <div style="color: var(--text-muted); font-size: 11px; font-weight: 700; letter-spacing: 0.05em;">ACCESS TIER</div>
+          <div style="font-weight: 700; color: #ffffff; margin-top: 4px;" id="modal-app-access">Self-serve Free/Trial</div>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.03); padding: 14px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+          <div style="color: var(--text-muted); font-size: 11px; font-weight: 700; letter-spacing: 0.05em;">API SURFACE</div>
+          <div style="font-weight: 700; color: #ffffff; margin-top: 4px;" id="modal-app-surface">Comprehensive REST API</div>
+        </div>
+
+        <div style="background: rgba(255,255,255,0.03); padding: 14px; border-radius: var(--radius-sm); border: 1px solid var(--border-color);">
+          <div style="color: var(--text-muted); font-size: 11px; font-weight: 700; letter-spacing: 0.05em;">MCP ECOSYSTEM</div>
+          <div style="font-weight: 700; color: #ffffff; margin-top: 4px;" id="modal-app-mcp">Official MCP available</div>
+        </div>
+      </div>
+
+      <div style="margin-bottom: 20px;">
+        <div style="font-size: 11px; font-weight: 700; color: var(--text-muted); margin-bottom: 6px; letter-spacing: 0.05em;">BUILDABILITY VERDICT & BLOCKER</div>
+        <div style="display: flex; gap: 10px; align-items: center;">
+          <span class="verdict-tag verdict-ready-now" id="modal-app-verdict">Ready Now</span>
+          <span style="font-size: 13px; color: var(--text-secondary);">Blocker: <strong id="modal-app-blocker" style="color: #ffffff;">None</strong></span>
+        </div>
+      </div>
+
+      <div style="margin-bottom: 20px; background: rgba(5,8,15,0.6); padding: 14px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); font-size: 13px;">
+        <div style="font-size: 11px; font-weight: 700; color: var(--accent-cyan); margin-bottom: 4px; letter-spacing: 0.05em;">VERIFICATION NOTES</div>
+        <p id="modal-app-notes" style="color: var(--text-secondary);">Accuracy note details</p>
+      </div>
+
+      <div>
+        <div style="font-size: 11px; font-weight: 700; color: var(--text-muted); margin-bottom: 4px; letter-spacing: 0.05em;">EVIDENCE DOCS URL</div>
+        <a id="modal-app-link" href="#" target="_blank" rel="noopener" style="font-family: var(--font-mono); font-size: 13px; word-break: break-all;">https://docs.example.com</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
